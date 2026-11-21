@@ -1,0 +1,10 @@
+,odds_ratio,ci_low,ci_high,p
+login_otp_authentication,24.334,9.505,62.301,0.0
+server_downtime_performance,7.189,4.59,11.258,0.0
+ui_usability,0.227,0.157,0.327,0.0
+aadhaar_kyc_linking,3.552,1.463,8.625,0.005
+payments_transactions,1.749,0.968,3.162,0.064
+documents_certificates,1.024,0.603,1.739,0.93
+customer_support_grievance,3.484,1.011,12.001,0.048
+privacy_security,0.888,0.464,1.702,0.721
+app_update_bugs,8.851,4.07,19.248,0.0

@@ -1,0 +1,9 @@
+app_name,agent,xlmr,vader
+ABHA,0.879,0.81,0.5
+Aarogya Setu,0.882,0.784,0.471
+BHIM,0.95,0.875,0.525
+DigiLocker,0.934,0.77,0.41
+IRCTC Rail Connect,0.955,0.932,0.545
+UMANG,0.894,0.894,0.383
+mAadhaar,0.963,0.852,0.537
+mParivahan,0.978,0.911,0.422

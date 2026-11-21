@@ -1,0 +1,11 @@
+label_primary_aspect,n,recall
+aadhaar_kyc_linking,13.0,0.231
+app_update_bugs,44.0,0.341
+customer_support_grievance,4.0,0.75
+documents_certificates,33.0,0.606
+login_otp_authentication,53.0,0.868
+other,78.0,0.244
+payments_transactions,12.0,0.833
+privacy_security,9.0,0.667
+server_downtime_performance,69.0,0.942
+ui_usability,21.0,0.571

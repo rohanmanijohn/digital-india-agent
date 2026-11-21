@@ -1,0 +1,28 @@
+section,measure,value
+representativeness,"test vs study sample, app_name: chi2(7)","10.72, p = 0.151"
+representativeness,"test vs study sample, rating: chi2(4)","5.31, p = 0.257"
+representativeness,mean rating test / study,2.46 / 2.48
+representativeness,human label vs star-proxy agreement,0.812
+dependence,ICC rating within app (all reviews),0.172
+dependence,ICC negativity within app (RQ1 sample),0.095
+dependence,RQ1 design effect / effective n,20.36 / 81 (of 1645)
+dependence,RQ4 design effect / effective n (human negativity within app),5.45 / 73
+rq1_app_fe,"LR test, aspects given app: chi2(9)","410.10, p = 9.60e-83"
+rq2_app_level,"ANOVA on 8 app means by category: F(4, 3)","3.40, p = 0.171"
+rq2_app_level,"mixed model (app random intercept), Wald test of category","chi2 = 13.30, p = 0.010"
+rq2_app_level,share of rating variance between apps (ICC),0.172
+aspect,n comparable,336
+aspect,primary-aspect accuracy,0.592
+aspect,human aspect among any agent aspect,0.646
+aspect,accuracy with merged categories (8 groups),0.738
+rq3,"no guidance: n, claim-free RAG / no-RAG","22, 0.09 / 0.14"
+rq3,"with guidance: n, claim-free RAG / no-RAG","78, 0.69 / 0.13"
+rq4_cluster,apps where agent > XLM-R / > VADER,7 / 8 of 8
+rq4_cluster,"app-cluster bootstrap 95% CI, accuracy difference vs XLM-R",[0.044 0.114]
+rq4_cluster,"app-cluster bootstrap 95% CI, accuracy difference vs VADER",[0.414 0.496]
+rq4_reweighted,agent accuracy at population language mix,0.947
+rq4_reweighted,xlmr accuracy at population language mix,0.905
+rq4_reweighted,vader accuracy at population language mix,0.619
+intra_rater,"label_sentiment: n, agreement, kappa","80, 0.988, 0.969"
+intra_rater,"label_primary_aspect: n, agreement, kappa","80, 0.738, 0.691"
+intra_rater,"aspect, merged categories: agreement, kappa","0.800, 0.734"
