@@ -13,7 +13,7 @@ data/
     ├── gold_set.xlsx                    # 400 reviews for manual labelling (RQ1 ground truth)
     ├── rq4_ablation.jsonl               # RAG vs no-RAG drafts + blind judge scores
     ├── rq4_human_rating.xlsx            # 30 blinded pairs for human validation of the judge
-    └── agent_results.jsonl              # full-pipeline demo batch (UI "Batch results" tab)
+    └── agent_results.jsonl              # full-pipeline demo batch (served by /api/results)
 reports/
 ├── figures/*.png                        # EDA and results figures
 ├── tables/*.csv                         # descriptive statistics and test outputs

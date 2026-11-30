@@ -124,10 +124,11 @@ The research questions were renumbered for the synopsis; script and file names k
 
 Middleware: CORS for the Vite dev server; per-request ID + latency logging (`X-Request-ID`, `X-Process-Time-ms`).
 
-## Web app tabs
+## Web app
 
-`#analyze` run one review through the agent · `#results` batch results · `#research` live RQ1–RQ4 results
-(e.g. http://localhost:5173/#research).
+One chat page: send a review, see the analysis, sources and checked draft, then edit, reject or approve it.
+Cases stay in the browser and export to CSV. On Windows, after `npm run build`, `start_demo.bat` serves API and UI
+together at http://localhost:8000. Batch and research results are available from the API routes above.
 
 ## Tests
 

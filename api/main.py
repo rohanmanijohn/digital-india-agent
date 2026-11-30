@@ -162,3 +162,10 @@ def research():
         "figures": sorted(p.name for p in (REPORTS / "figures").glob("*.png")),
         "summary": summary.read_text(encoding="utf-8") if summary.exists() else "",
     }
+
+
+# ---------- production: serve the built React app from the same server ----------
+# `npm run build` (or vite build) writes frontend/dist; mounted last so every /api route above takes priority.
+FRONTEND_DIST = ROOT / "frontend" / "dist"
+if FRONTEND_DIST.exists():
+    app.mount("/", StaticFiles(directory=FRONTEND_DIST, html=True), name="frontend")
