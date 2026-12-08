@@ -1,0 +1,10 @@
+split,reference,system,n,accuracy,macro_f1,cohen_kappa
+"development (pilot, prompts designed here)",star-rating proxy,LLM agent,937,0.783,0.571,0.558
+"development (pilot, prompts designed here)",star-rating proxy,VADER,937,0.55,0.462,0.297
+"development (pilot, prompts designed here)",star-rating proxy,XLM-R,937,0.774,0.588,0.552
+study sample (new data),star-rating proxy,LLM agent,2000,0.808,0.601,0.615
+study sample (new data),star-rating proxy,VADER,2000,0.57,0.481,0.34
+study sample (new data),star-rating proxy,XLM-R,2000,0.784,0.603,0.585
+held-out test set,human labels,LLM agent,400,0.928,0.833,0.841
+held-out test set,human labels,VADER,400,0.472,0.45,0.257
+held-out test set,human labels,XLM-R,400,0.848,0.693,0.68
